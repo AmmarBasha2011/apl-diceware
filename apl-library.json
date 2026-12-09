@@ -1,20 +1,20 @@
 {
-  "name": "diceware",
-  "package": "diceware",
-  "version": "1.0.0",
-  "title": "مكتبة diceware — مكتبة diceware للغة APL للغة APL",
-  "description": "مكتبة diceware للغة APL. كلمات عربية للغة APL تلف حزمة diceware.",
-  "entry": "diceware_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "diceware"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "diceware"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-diceware"
+ "name": "diceware",
+ "package": "diceware",
+ "version": "1.0.0",
+ "title": "مكتبة diceware للغة APL",
+ "description": "مكتبة diceware للغة APL. كلمات عربية للغة APL تلف حزمة diceware.",
+ "entry": "diceware_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "diceware"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "diceware"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-diceware"
 }
